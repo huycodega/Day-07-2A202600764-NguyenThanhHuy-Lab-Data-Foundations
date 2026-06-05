@@ -1,0 +1,72 @@
+Definition
+----------
+Attention-deficit/hyperactivity disorder (ADHD) is a developmental disorder characterized by distractibility, hyperactivity, impulsive behaviors, and the inability to remain focused on tasks or activities.
+
+
+Description
+-----------
+ADHD, also known as hyperkinetic disorder (HKD) outside of the United States, is estimated to affect 3-9% of children, and afflicts boys more often than girls. Although difficult to assess in infancy and toddlerhood, signs of ADHD may begin to appear as early as age two or three, but the symptom picture changes as adolescence approaches. Many symptoms, particularly hyperactivity, diminish in early adulthood, but impulsivity and inatten- tion problems remain with up to 50% of ADHD individu- als throughout their adult life.
+Children with ADHD have short attention spans, becoming easily bored and/or frustrated with tasks. Although they may be quite intelligent, their lack of focus frequently results in poor grades and difficulties in school. ADHD children act impulsively, taking action first and thinking later. They are constantly moving, running, climbing, squirming, and fidgeting, but often have trouble with gross and fine motor skills and, as a result, may be
+physically clumsy and awkward. Their clumsiness may extend to the social arena, where they are sometimes shunned due to their impulsive and intrusive behavior.
+
+
+Causes and symptoms
+-------------------
+The causes of ADHD are not known. However, it appears that heredity plays a major role in the develop- ment of ADHD. Children with an ADHD parent or sib- ling are more likely to develop the disorder themselves. Before birth, ADHD children may have been exposed to poor maternal nutrition, viral infections, or maternal substance abuse. In early childhood, exposure to lead or other toxins can cause ADHD-like symptoms. Traumatic brain injury or neurological disorders may also trigger ADHD symptoms. Although the exact cause of ADHD is not known, an imbalance of certain neurotransmitters, the chemicals in the brain that transmit messages between nerve cells, is believed to be the mechanism behind ADHD symptoms.
+A widely publicized study conducted by Dr. Ben Feingold in the early 1970s suggested that allergies to certain foods and food additives caused the characteristic hyperactivity of ADHD children. Although some chil- dren may have adverse reactions to certain foods that can affect their behavior (for example, a rash might tem- porarily cause a child to be distracted from other tasks), carefully controlled follow-up studies have uncovered no link between food allergies and ADHD. Another popular- ly held misconception about food and ADHD is that the consumption of sugar causes hyperactive behavior. Again, studies have shown no link between sugar intake and ADHD. It is important to note, however, that a nutri- tionally balanced diet is important for normal develop- ment in all children.
+Psychologists and other mental health professionals typically use the criteria listed in the Diagnostic and Sta- tistical Manual of Mental Disorders, Fourth Edition (DSM-IV) as a guideline for determining the presence of ADHD. For a diagnosis of ADHD, DSM-IV requires the presence of at least six of the following symptoms of inattention, or six or more symptoms of hyperactivity and impulsivity combined:
+Inattention:
+fails to pay close attention to detail or makes careless mistakes in schoolwork or other activities
+has difficulty sustaining attention in tasks or activities
+does not appear to listen when spoken to
+does not follow through on instructions and does not finish tasks
+has difficulty organizing tasks and activities
+avoids or dislikes tasks that require sustained mental effort (e.g., homework)
+is easily distracted
+is forgetful in daily activities Hyperactivity:
+fidgets with hands or feet or squirms in seat
+does not remain seated when expected to
+runs or climbs excessively when inappropriate (in ado- lescence and adults, feelings of restlessness)
+has difficulty playing quietly
+is constantly on the move
+talks excessively Impulsivity:
+blurts out answers before the question has been com- pleted
+has difficulty waiting for his or her turn
+interrupts and/or intrudes on others
+DSM-IV also requires that some symptoms develop before age seven, and that they significantly impair func- tioning in two or more settings (e.g., home and school) for a period of at least six months. Children who meet the symptom criteria for inattention, but not for hyperactivi- ty/impulsivity are diagnosed with Attention-Deficit/ Hyperactivity Disorder, Predominantly Inattentive Type, commonly called ADD. (Young girls with ADHD may not be diagnosed because they have mainly this subtype of the disorder.)
+
+
+Diagnosis
+---------
+The first step in determining if a child has ADHD is to consult with a pediatrician. The pediatrician can make an initial evaluation of the child’s developmental maturi- ty compared to other children in his or her age group. The physician should also perform a comprehensive physical examination to rule out any organic causes of ADHD symptoms, such as an overactive thyroid or vision or hearing problems.
+If no organic problem can be found, a psychologist, psychiatrist, neurologist, neuropsychologist, or learning specialist is typically consulted to perform a comprehen- sive ADHD assessment. A complete medical, family, social, psychiatric, and educational history is compiled from existing medical and school records and from interviews with parents and teachers. Interviews may also be conducted with the child, depending on his or her age. Along with these interviews, several clinical inventories may also be used, such as the Conners Rat- ing Scales (Teacher’s Questionnaire and Parent’s Ques-
+tionnaire), Child Behavior Checklist (CBCL), and the Achenbach Child Behavior Rating Scales. These inven- tories provide valuable information on the child’s behav- ior in different settings and situations. In addition, the Wender Utah Rating Scale has been adapted for use in diagnosing ADHD in adults.
+It is important to note that mental disorders such as depression and anxiety disorder can cause symptoms similar to ADHD. A complete and comprehensive psy- chiatric assessment is critical to differentiate ADHD from other possible mood and behavioral disorders. Bipolar disorder, for example, may be misdiagnosed, as ADHD.
+Public schools are required by federal law to offer free ADHD testing upon request. A pediatrician can also provide a referral to a psychologist or pediatric specialist for ADHD assessment. Parents should check with their insurance plans to see if these services are covered.
+
+
+Treatment
+---------
+Psychosocial therapy, usually combined with med- ications, is the treatment approach of choice to alleviate ADHD symptoms. Psychostimulants, such as dextroam- phetamine (Dexedrine), pemoline (Cylert), and methyl- phenidate (Ritalin) are commonly prescribed to control hyperactive and impulsive behavior and increase atten- tion span. They work by stimulating the production of certain neurotransmitters in the brain. Possible side effects of stimulants include nervous tics, irregular heart- beat, loss of appetite, and insomnia. However, the med- ications are usually well-tolerated and safe in most cases.
+In children who don’t respond well to stimulant ther- apy, tricyclic antidepressants such as desipramine (Nor- pramin, Pertofane) and amitriptyline (Elavil) are fre- quently recommended. Reported side effects of these drugs include persistent dry mouth, sedation, disorien- tation, and cardiac arrhythmia (particularly with desipramine). Other medications prescribed for ADHD therapy include buproprion (Wellbutrin), an antidepres- sant; fluoxetine (Prozac), an SSRI antidepressant; and carbamazepine (Tegretol, Atretol), an anticonvulsant drug. Clonidine (Catapres), an antihypertensive medica- tion, has also been used to control aggression and hyper-
+activity in some ADHD children, although it should not be used with Ritalin. A child’s response to medication will change with age and maturation, so ADHD symp- toms should be monitored closely and prescriptions adjusted accordingly.
+Behavior modification therapy uses a reward system to reinforce good behavior and task completion and can be implemented both in the classroom and at home. A tangible reward such as a sticker may be given to the child every time he completes a task or behaves in an accept- able manner. A chart system may be used to display the stickers and visually illustrate the child’s progress. When a certain number of stickers are collected, the child may trade them in for a bigger reward such as a trip to the zoo or a day at the beach. The reward system stays in place until the good behavior becomes ingrained.
+A variation of this technique, cognitive-behavioral therapy, works to decrease impulsive behavior by get- ting the child to recognize the connection between thoughts and behavior, and to change behavior by chang- ing negative thinking patterns.
+Individual psychotherapy can help an ADHD child build self-esteem, give them a place to discuss their wor- ries and anxieties, and help them gain insight into their behavior and feelings. Family therapy may also be ben- eficial in helping family members develop coping skills and in working through feelings of guilt or anger parents may be experiencing.
+ADHD children perform better within a familiar, consistent, and structured routine with positive reinforce- ments for good behavior and real consequences for bad. Family, friends, and caretakers should all be educated on the special needs and behaviors of the ADHD child. Communication between parents and teachers is espe- cially critical to ensuring an ADHD child has an appro- priate learning environment.
+
+
+Alternative treatment
+---------------------
+A number of alternative treatments exist for ADHD. Although there is a lack of controlled studies to prove their efficacy, proponents report that they are successful in controlling symptoms in some ADHD patients. Some of the more popular alternative treatments include:
+EEG (electroencephalograph) biofeedback. By mea- suring brainwave activity and teaching the ADHD patient which type of brainwave is associated with attention, EEG biofeedback attempts to train patients to generate the desired brainwave activity.
+Dietary therapy. Based in part on the Feingold food allergy diet, dietary therapy focuses on a nutritional plan that is high in protein and complex carbohydrates and free of white sugar and salicylate-containing foods such as strawberries, tomatoes, and grapes.
+Herbal therapy. Herbal therapy uses a variety of natur- al remedies to address the symptoms of ADHD, such as ginkgo (Gingko biloba) for memory and mental sharpness and chamomile (Matricaria recutita) extract for calming. The safety of herbal remedies has not been demonstrated in controlled studies. For example, it is known that gingko may affect blood coagulation, but controlled studies have not yet evaluated the risk of the effect.
+Homeopathic medicine. This is probably the most effec- tive alternative therapy for ADD and ADHD because it treats the whole person at a core level. Constitutional homeopathic care is most appropriate and requires con- sulting with a well-trained homeopath who has experi- ence working with ADD and ADHD individuals.
+
+
+Prognosis
+---------
+Untreated, ADHD negatively affects a child’s social and educational performance and can seriously damage his or her sense of self-esteem. ADHD children have impaired relationships with their peers, and may be looked upon as social outcasts. They may be perceived as slow learners or troublemakers in the classroom. Siblings and even parents may develop resentful feelings towards the ADHD child.
+Some ADHD children also develop a conduct disor- der problem. For those adolescents who have both ADHD and a conduct disorder, up to 25% go on to devel- op antisocial personality disorder and the criminal behav- ior, substance abuse, and high rate of suicide attempts that are symptomatic of it. Children diagnosed with ADHD are also more likely to have a learning disorder, a mood disorder such as depression, or an anxiety disorder.
+Approximately 70-80% of ADHD patients treated with stimulant medication experience significant relief from symptoms, at least in the short-term. Approximate- ly half of ADHD children seem to “outgrow” the disor- der in adolescence or early adulthood; the other half will retain some or all symptoms of ADHD as adults. With early identification and intervention, careful compliance with a treatment program, and a supportive and nurturing home and school environment, ADHD children can flourish socially and academically.
